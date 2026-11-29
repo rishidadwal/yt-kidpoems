@@ -294,6 +294,15 @@
       "at": "2026-11-28T12:52:11.784054+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Pom pom bo bo! Dance Song",
+      "video_id": "V-IzHpFbdro",
+      "mode": "dance",
+      "at": "2026-11-29T12:20:49.268459+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -324,7 +333,8 @@
     "a dinosaur stomp dance",
     "a sunny beach dance",
     "a bedtime wiggle dance",
-    "a farm animal disco"
+    "a farm animal disco",
+    "a space rocket dance"
   ],
   "compilations": [
     {
