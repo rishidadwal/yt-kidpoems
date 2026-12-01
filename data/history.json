@@ -314,6 +314,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "IBMWORjBDJQ"
+    },
+    {
+      "lang": "en",
+      "title": "Bam bam pa pa! Dance Song",
+      "video_id": "6KY2NSM6vG4",
+      "mode": "dance",
+      "at": "2026-12-01T19:22:25.906353+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -345,7 +354,8 @@
     "a sunny beach dance",
     "a bedtime wiggle dance",
     "a farm animal disco",
-    "a space rocket dance"
+    "a space rocket dance",
+    "a fruit salad dance"
   ],
   "compilations": [
     {
