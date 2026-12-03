@@ -323,6 +323,15 @@
       "at": "2026-12-01T19:22:25.906353+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Wooz wooz zee zee! Dance Song",
+      "video_id": "2odQeMfsR8o",
+      "mode": "dance",
+      "at": "2026-12-03T00:36:06.627973+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -355,7 +364,8 @@
     "a bedtime wiggle dance",
     "a farm animal disco",
     "a space rocket dance",
-    "a fruit salad dance"
+    "a fruit salad dance",
+    "a teddy bear dance"
   ],
   "compilations": [
     {
