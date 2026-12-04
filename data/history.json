@@ -30,7 +30,8 @@
     "Humpty Dumpty",
     "Twinkle Twinkle Little Star",
     "Humpty Dumpty",
-    "Little Bo Peep"
+    "Little Bo Peep",
+    "Hickory Dickory Dock"
   ],
   "videos": [
     {
@@ -330,6 +331,15 @@
       "video_id": "2odQeMfsR8o",
       "mode": "dance",
       "at": "2026-12-03T00:36:06.627973+00:00",
+      "privacy": "private",
+      "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Hickory Dickory Dock",
+      "video_id": "m9tQ6hmU4KM",
+      "mode": "poem",
+      "at": "2026-12-04T03:19:27.737103+00:00",
       "privacy": "private",
       "publish_at": null
     }
