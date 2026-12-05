@@ -342,6 +342,15 @@
       "at": "2026-12-04T03:19:27.737103+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Zim Zam Fluff Dance Song",
+      "video_id": "LCq-X6erKZY",
+      "mode": "dance",
+      "at": "2026-12-05T10:41:20.883103+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -375,7 +384,8 @@
     "a farm animal disco",
     "a space rocket dance",
     "a fruit salad dance",
-    "a teddy bear dance"
+    "a teddy bear dance",
+    "a snowy winter dance"
   ],
   "compilations": [
     {
