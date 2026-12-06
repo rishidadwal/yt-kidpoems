@@ -2,7 +2,8 @@
   "done_topics": [
     "a little elephant who loves bath time",
     "counting stars from one to ten",
-    "the colors of the rainbow"
+    "the colors of the rainbow",
+    "a sleepy moon saying goodnight"
   ],
   "done_rhymes": [
     "Rain Rain Go Away",
@@ -351,6 +352,16 @@
       "at": "2026-12-05T10:41:20.883103+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Wave Goodnight to Mr. Moon",
+      "video_id": "wFdNc00YiZ4",
+      "mode": "poem",
+      "at": "2026-12-06T12:32:11.741505+00:00",
+      "privacy": "private",
+      "publish_at": null,
+      "short_id": "PjuXZvaaTyo"
     }
   ],
   "done_dance_topics": [
