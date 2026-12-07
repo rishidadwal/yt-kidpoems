@@ -362,6 +362,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "PjuXZvaaTyo"
+    },
+    {
+      "lang": "en",
+      "title": "Pom pom kiki kiki! Dance Song",
+      "video_id": "6m5E2PeVx3o",
+      "mode": "dance",
+      "at": "2026-12-07T13:47:47.117557+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -396,7 +405,8 @@
     "a space rocket dance",
     "a fruit salad dance",
     "a teddy bear dance",
-    "a snowy winter dance"
+    "a snowy winter dance",
+    "a train choo choo dance"
   ],
   "compilations": [
     {
