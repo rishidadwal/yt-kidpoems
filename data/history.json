@@ -382,6 +382,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "Wx4drH1zQwM"
+    },
+    {
+      "lang": "en",
+      "title": "Zibby Zop Pop! Dance Song",
+      "video_id": "pK3TSu8oEjY",
+      "mode": "dance",
+      "at": "2026-12-09T14:28:51.471374+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -417,7 +426,8 @@
     "a fruit salad dance",
     "a teddy bear dance",
     "a snowy winter dance",
-    "a train choo choo dance"
+    "a train choo choo dance",
+    "a bubble bath dance"
   ],
   "compilations": [
     {
