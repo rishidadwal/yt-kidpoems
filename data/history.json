@@ -402,6 +402,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "GrWybDKYUYI"
+    },
+    {
+      "lang": "en",
+      "title": "Zim Zam Bop Dance Song",
+      "video_id": "ZMpYCKLbx2k",
+      "mode": "dance",
+      "at": "2026-12-11T18:29:11.553355+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -438,7 +447,8 @@
     "a teddy bear dance",
     "a snowy winter dance",
     "a train choo choo dance",
-    "a bubble bath dance"
+    "a bubble bath dance",
+    "a colours dance"
   ],
   "compilations": [
     {
