@@ -1,26 +1,26 @@
 {
-  "at": "2026-12-13T16:05:01.864330+00:00",
+  "at": "2026-12-14T19:35:12.926744+00:00",
   "offline": false,
   "upload": true,
   "results": [
     {
-      "lang": "en",
-      "title": "Zoodle Wop Pop Dance Song",
-      "status": "uploaded",
-      "level": 2,
-      "video_id": "U2iwJl1HVeU"
+      "lang": "hi",
+      "title": "Jump Like a Happy Frog",
+      "status": "error",
+      "error": "Gemini failed after 4 tries: HTTP 503"
     },
     {
-      "lang": "hi",
-      "title": "ज़ूडल वॉप पॉप - मस्ती भरा डांस गीत",
-      "status": "rendered",
-      "level": 2
+      "lang": "en",
+      "title": "Jump Like a Happy Frog",
+      "status": "uploaded",
+      "level": 1,
+      "video_id": "TkCVEVd3L_U"
     },
     {
       "lang": "es",
-      "title": "¡Zoodle Wop Pop! La canción del movimiento",
+      "title": "¡A saltar bajo la lluvia!",
       "status": "rendered",
-      "level": 2
+      "level": 1
     }
   ]
 }

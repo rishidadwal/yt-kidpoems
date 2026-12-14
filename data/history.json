@@ -4,7 +4,8 @@
     "counting stars from one to ten",
     "the colors of the rainbow",
     "a sleepy moon saying goodnight",
-    "brushing teeth every morning"
+    "brushing teeth every morning",
+    "a happy frog jumping in the rain"
   ],
   "done_rhymes": [
     "Rain Rain Go Away",
@@ -428,6 +429,15 @@
       "video_id": "U2iwJl1HVeU",
       "mode": "dance",
       "at": "2026-12-13T16:04:55.934808+00:00",
+      "privacy": "private",
+      "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Jump Like a Happy Frog",
+      "video_id": "TkCVEVd3L_U",
+      "mode": "poem",
+      "at": "2026-12-14T19:35:08.273052+00:00",
       "privacy": "private",
       "publish_at": null
     }
