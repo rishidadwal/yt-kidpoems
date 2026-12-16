@@ -6,7 +6,8 @@
     "a sleepy moon saying goodnight",
     "brushing teeth every morning",
     "a happy frog jumping in the rain",
-    "the alphabet animals A to E"
+    "the alphabet animals A to E",
+    "washing hands before eating"
   ],
   "done_rhymes": [
     "Rain Rain Go Away",
@@ -450,6 +451,16 @@
       "at": "2026-12-15T21:38:31.941792+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Wash, Wash Before We Eat!",
+      "video_id": "yOScqNCrE2Y",
+      "mode": "poem",
+      "at": "2026-12-16T13:37:04.367949+00:00",
+      "privacy": "private",
+      "publish_at": null,
+      "short_id": "u0HVOzxG5UY"
     }
   ],
   "done_dance_topics": [
