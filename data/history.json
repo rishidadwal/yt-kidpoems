@@ -461,6 +461,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "u0HVOzxG5UY"
+    },
+    {
+      "lang": "en",
+      "title": "Meowbi Bobo Bop Dance Song",
+      "video_id": "RKIHSp-w8Lc",
+      "mode": "dance",
+      "at": "2026-12-17T08:49:31.565254+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -499,7 +508,8 @@
     "a train choo choo dance",
     "a bubble bath dance",
     "a colours dance",
-    "a counting one two three dance"
+    "a counting one two three dance",
+    "a happy kitten dance"
   ],
   "compilations": [
     {
