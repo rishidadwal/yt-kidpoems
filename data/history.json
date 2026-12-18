@@ -7,7 +7,8 @@
     "brushing teeth every morning",
     "a happy frog jumping in the rain",
     "the alphabet animals A to E",
-    "washing hands before eating"
+    "washing hands before eating",
+    "a kind little cat sharing toys"
   ],
   "done_rhymes": [
     "Rain Rain Go Away",
@@ -468,6 +469,15 @@
       "video_id": "RKIHSp-w8Lc",
       "mode": "dance",
       "at": "2026-12-17T08:49:31.565254+00:00",
+      "privacy": "private",
+      "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Can You Share Your Toys Today?",
+      "video_id": "ucLvkyuPbiM",
+      "mode": "poem",
+      "at": "2026-12-18T07:43:45.436158+00:00",
       "privacy": "private",
       "publish_at": null
     }
