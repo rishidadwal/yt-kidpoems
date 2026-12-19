@@ -480,6 +480,15 @@
       "at": "2026-12-18T07:43:45.436158+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Flib-flab-loo Dance Song",
+      "video_id": "f3T8_LExe7U",
+      "mode": "dance",
+      "at": "2026-12-19T07:46:48.230085+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -519,7 +528,8 @@
     "a bubble bath dance",
     "a colours dance",
     "a counting one two three dance",
-    "a happy kitten dance"
+    "a happy kitten dance",
+    "a butterfly garden dance"
   ],
   "compilations": [
     {
