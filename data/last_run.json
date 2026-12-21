@@ -1,24 +1,24 @@
 {
-  "at": "2026-12-20T07:43:36.398102+00:00",
+  "at": "2026-12-21T08:58:44.799796+00:00",
   "offline": false,
   "upload": true,
   "results": [
     {
+      "lang": "es",
+      "title": "Yo-zi-bop Dance Song",
+      "status": "error",
+      "error": "Gemini failed after 4 tries: HTTP 503"
+    },
+    {
       "lang": "en",
-      "title": "Wake Up, Stretch Up High!",
+      "title": "Yo-zi-bop Dance Song",
       "status": "uploaded",
       "level": 2,
-      "video_id": "-Wx_KTxoCmI"
+      "video_id": "25Ez5NT2sEs"
     },
     {
       "lang": "hi",
-      "title": "जागो-जागो, छू लो आसमान!",
-      "status": "rendered",
-      "level": 2
-    },
-    {
-      "lang": "es",
-      "title": "¡A despertar y a estirar!",
+      "title": "यो-ज़ी-बॉप! नाचो गाओ गीत",
       "status": "rendered",
       "level": 2
     }

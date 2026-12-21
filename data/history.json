@@ -499,6 +499,15 @@
       "at": "2026-12-20T07:43:32.452214+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Yo-zi-bop Dance Song",
+      "video_id": "25Ez5NT2sEs",
+      "mode": "dance",
+      "at": "2026-12-21T08:58:39.773360+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -539,7 +548,8 @@
     "a colours dance",
     "a counting one two three dance",
     "a happy kitten dance",
-    "a butterfly garden dance"
+    "a butterfly garden dance",
+    "a pirate ship dance"
   ],
   "compilations": [
     {
