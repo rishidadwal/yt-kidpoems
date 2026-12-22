@@ -40,7 +40,8 @@
     "Little Bo Peep",
     "Hickory Dickory Dock",
     "Twinkle Twinkle Little Star",
-    "Humpty Dumpty"
+    "Humpty Dumpty",
+    "Hey Diddle Diddle"
   ],
   "videos": [
     {
@@ -508,6 +509,16 @@
       "at": "2026-12-21T08:58:39.773360+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Hey Diddle Diddle",
+      "video_id": "FMVkaeiJwkA",
+      "mode": "poem",
+      "at": "2026-12-22T08:54:26.411083+00:00",
+      "privacy": "private",
+      "publish_at": null,
+      "short_id": "x1h99fB4Mf4"
     }
   ],
   "done_dance_topics": [
