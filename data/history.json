@@ -519,6 +519,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "x1h99fB4Mf4"
+    },
+    {
+      "lang": "en",
+      "title": "Zim Zam Zoodle Dance Song",
+      "video_id": "vaN_HbPfdJs",
+      "mode": "dance",
+      "at": "2026-12-23T09:31:35.363907+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -560,7 +569,8 @@
     "a counting one two three dance",
     "a happy kitten dance",
     "a butterfly garden dance",
-    "a pirate ship dance"
+    "a pirate ship dance",
+    "a rainbow dance"
   ],
   "compilations": [
     {
