@@ -41,7 +41,8 @@
     "Hickory Dickory Dock",
     "Twinkle Twinkle Little Star",
     "Humpty Dumpty",
-    "Hey Diddle Diddle"
+    "Hey Diddle Diddle",
+    "Baa Baa Black Sheep"
   ],
   "videos": [
     {
@@ -528,6 +529,16 @@
       "at": "2026-12-23T09:31:35.363907+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Baa Baa Black Sheep",
+      "video_id": "g4p9HWMAsao",
+      "mode": "poem",
+      "at": "2026-12-24T08:31:35.311452+00:00",
+      "privacy": "private",
+      "publish_at": null,
+      "short_id": "CtracROhCUo"
     }
   ],
   "done_dance_topics": [
