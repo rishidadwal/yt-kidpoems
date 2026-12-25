@@ -539,6 +539,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "CtracROhCUo"
+    },
+    {
+      "lang": "en",
+      "title": "Binki Bom Bom Dance Song",
+      "video_id": "UiMI-yR3zoI",
+      "mode": "dance",
+      "at": "2026-12-25T09:11:27.799053+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -581,7 +590,8 @@
     "a happy kitten dance",
     "a butterfly garden dance",
     "a pirate ship dance",
-    "a rainbow dance"
+    "a rainbow dance",
+    "a jungle animal dance party"
   ],
   "compilations": [
     {
