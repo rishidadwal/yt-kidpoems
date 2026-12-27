@@ -559,6 +559,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "Fgva4bLIi18"
+    },
+    {
+      "lang": "en",
+      "title": "Ooki Bop Cha! Dance Song",
+      "video_id": "d6fH1bPAtu8",
+      "mode": "dance",
+      "at": "2026-12-27T10:37:07.998353+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -602,7 +611,8 @@
     "a butterfly garden dance",
     "a pirate ship dance",
     "a rainbow dance",
-    "a jungle animal dance party"
+    "a jungle animal dance party",
+    "a silly monkey dance"
   ],
   "compilations": [
     {
