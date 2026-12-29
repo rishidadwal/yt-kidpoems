@@ -1,25 +1,24 @@
 {
-  "at": "2026-12-28T10:46:05.579624+00:00",
+  "at": "2026-12-29T10:59:35.655372+00:00",
   "offline": false,
   "upload": true,
   "results": [
     {
-      "lang": "es",
-      "title": "Hey Diddle Diddle",
-      "status": "error",
-      "error": "Gemini failed after 4 tries: HTTP 503"
-    },
-    {
       "lang": "en",
-      "title": "Hey Diddle Diddle",
+      "title": "Bam bam kiki kiki! Dance Song",
       "status": "uploaded",
       "level": 2,
-      "video_id": "Tc_zIYOYv-U",
-      "short_id": "3YxrE8pjmQY"
+      "video_id": "sXrjUS7Cjm8"
     },
     {
       "lang": "hi",
-      "title": "हे डिडल डिडल",
+      "title": "बम बम कीकी कीकी - मस्ती भरा बालगीत",
+      "status": "rendered",
+      "level": 2
+    },
+    {
+      "lang": "es",
+      "title": "¡Bam bam kiki kiki! A mover el cuerpo",
       "status": "rendered",
       "level": 2
     }

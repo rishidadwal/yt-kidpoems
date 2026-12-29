@@ -579,6 +579,15 @@
       "privacy": "private",
       "publish_at": null,
       "short_id": "3YxrE8pjmQY"
+    },
+    {
+      "lang": "en",
+      "title": "Bam bam kiki kiki! Dance Song",
+      "video_id": "sXrjUS7Cjm8",
+      "mode": "dance",
+      "at": "2026-12-29T10:59:30.184755+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -623,7 +632,8 @@
     "a pirate ship dance",
     "a rainbow dance",
     "a jungle animal dance party",
-    "a silly monkey dance"
+    "a silly monkey dance",
+    "a rainy day puddle dance"
   ],
   "compilations": [
     {
