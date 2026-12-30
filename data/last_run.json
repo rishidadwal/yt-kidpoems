@@ -1,24 +1,24 @@
 {
-  "at": "2026-12-29T10:59:35.655372+00:00",
+  "at": "2026-12-30T09:51:39.127886+00:00",
   "offline": false,
   "upload": true,
   "results": [
     {
-      "lang": "en",
-      "title": "Bam bam kiki kiki! Dance Song",
-      "status": "uploaded",
-      "level": 2,
-      "video_id": "sXrjUS7Cjm8"
+      "lang": "hi",
+      "title": "Hickory Dickory Dock",
+      "status": "error",
+      "error": "Gemini failed after 4 tries: HTTP 503"
     },
     {
-      "lang": "hi",
-      "title": "बम बम कीकी कीकी - मस्ती भरा बालगीत",
-      "status": "rendered",
-      "level": 2
+      "lang": "en",
+      "title": "Hickory Dickory Dock",
+      "status": "uploaded",
+      "level": 2,
+      "video_id": "Y6YoB5BeM5A"
     },
     {
       "lang": "es",
-      "title": "¡Bam bam kiki kiki! A mover el cuerpo",
+      "title": "Hickory, dickory, dock (El ratón y el reloj)",
       "status": "rendered",
       "level": 2
     }
