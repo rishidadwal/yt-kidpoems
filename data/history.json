@@ -9,7 +9,8 @@
     "the alphabet animals A to E",
     "washing hands before eating",
     "a kind little cat sharing toys",
-    "the sun waking up the farm animals"
+    "the sun waking up the farm animals",
+    "five little ducks going to school"
   ],
   "done_rhymes": [
     "Rain Rain Go Away",
@@ -605,6 +606,15 @@
       "video_id": "uaW73Egu_iI",
       "mode": "dance",
       "at": "2026-12-31T09:33:28.903456+00:00",
+      "privacy": "private",
+      "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Five Little Ducks at School",
+      "video_id": "_wksyKUlEik",
+      "mode": "poem",
+      "at": "2027-01-01T09:32:03.837154+00:00",
       "privacy": "private",
       "publish_at": null
     }
