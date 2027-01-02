@@ -617,6 +617,15 @@
       "at": "2027-01-01T09:32:03.837154+00:00",
       "privacy": "private",
       "publish_at": null
+    },
+    {
+      "lang": "en",
+      "title": "Tak tak bam bam! Dance Song",
+      "video_id": "H4ImolNsz4E",
+      "mode": "dance",
+      "at": "2027-01-02T11:04:34.472439+00:00",
+      "privacy": "private",
+      "publish_at": null
     }
   ],
   "done_dance_topics": [
@@ -663,7 +672,8 @@
     "a jungle animal dance party",
     "a silly monkey dance",
     "a rainy day puddle dance",
-    "a birthday party dance"
+    "a birthday party dance",
+    "a dinosaur stomp dance"
   ],
   "compilations": [
     {
